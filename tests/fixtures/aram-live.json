@@ -1,0 +1,621 @@
+{
+    "activePlayer":  {
+                         "currentGold":  33.333335876464847,
+                         "level":  3,
+                         "riotId":  "Player 4#TEST"
+                     },
+    "allPlayers":  [
+                       {
+                           "championName":  "Sona",
+                           "rawChampionName":  "game_character_displayname_Sona",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Bandleglass Mirror",
+                                             "itemID":  4642,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_4642_Description",
+                                             "rawDisplayName":  "Item_4642_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Tear of the Goddess",
+                                             "itemID":  3070,
+                                             "price":  400,
+                                             "rawDescription":  "GeneratedTip_Item_3070_Description",
+                                             "rawDisplayName":  "Item_3070_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  2,
+                                             "displayName":  "Health Potion",
+                                             "itemID":  2003,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_2003_Description",
+                                             "rawDisplayName":  "Item_2003_Name",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 1#TEST",
+                           "riotIdGameName":  "Player 1",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  2,
+                                          "creepScore":  0,
+                                          "deaths":  0,
+                                          "kills":  1,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "ORDER"
+                       },
+                       {
+                           "championName":  "Shyvana",
+                           "rawChampionName":  "game_character_displayname_Shyvana",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Crystalline Bracer",
+                                             "itemID":  3801,
+                                             "price":  100,
+                                             "rawDescription":  "GeneratedTip_Item_3801_Description",
+                                             "rawDisplayName":  "Item_3801_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Ruby Crystal",
+                                             "itemID":  1028,
+                                             "price":  400,
+                                             "rawDescription":  "GeneratedTip_Item_1028_Description",
+                                             "rawDisplayName":  "Item_1028_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 2#TEST",
+                           "riotIdGameName":  "Player 2",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  2,
+                                          "creepScore":  0,
+                                          "deaths":  0,
+                                          "kills":  1,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "ORDER"
+                       },
+                       {
+                           "championName":  "Swain",
+                           "rawChampionName":  "game_character_displayname_Swain",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Catalyst of Aeons",
+                                             "itemID":  3803,
+                                             "price":  200,
+                                             "rawDescription":  "GeneratedTip_Item_3803_Description",
+                                             "rawDisplayName":  "Item_3803_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  2,
+                                             "displayName":  "Health Potion",
+                                             "itemID":  2003,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_2003_Description",
+                                             "rawDisplayName":  "Item_2003_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 3#TEST",
+                           "riotIdGameName":  "Player 3",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  3,
+                                          "creepScore":  0,
+                                          "deaths":  0,
+                                          "kills":  0,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "ORDER"
+                       },
+                       {
+                           "championName":  "Caitlyn",
+                           "rawChampionName":  "game_character_displayname_Caitlyn",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "B. F. Sword",
+                                             "itemID":  1038,
+                                             "price":  1300,
+                                             "rawDescription":  "GeneratedTip_Item_1038_Description",
+                                             "rawDisplayName":  "Item_1038_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  2,
+                                             "displayName":  "Health Potion",
+                                             "itemID":  2003,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_2003_Description",
+                                             "rawDisplayName":  "Item_2003_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 4#TEST",
+                           "riotIdGameName":  "Player 4",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  2,
+                                          "creepScore":  0,
+                                          "deaths":  0,
+                                          "kills":  0,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "ORDER"
+                       },
+                       {
+                           "championName":  "Fizz",
+                           "rawChampionName":  "game_character_displayname_Fizz",
+                           "isBot":  false,
+                           "isDead":  true,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Sheen",
+                                             "itemID":  3057,
+                                             "price":  650,
+                                             "rawDescription":  "GeneratedTip_Item_3057_Description",
+                                             "rawDisplayName":  "Item_3057_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Amplifying Tome",
+                                             "itemID":  1052,
+                                             "price":  400,
+                                             "rawDescription":  "GeneratedTip_Item_1052_Description",
+                                             "rawDisplayName":  "Item_1052_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  2,
+                                             "displayName":  "Health Potion",
+                                             "itemID":  2003,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_2003_Description",
+                                             "rawDisplayName":  "Item_2003_Name",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Boots",
+                                             "itemID":  1001,
+                                             "price":  300,
+                                             "rawDescription":  "GeneratedTip_Item_1001_Description",
+                                             "rawDisplayName":  "Item_1001_Name",
+                                             "slot":  3
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.5336761474609375,
+                           "riotId":  "Player 5#TEST",
+                           "riotIdGameName":  "Player 5",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  0,
+                                          "creepScore":  0,
+                                          "deaths":  1,
+                                          "kills":  1,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "ORDER"
+                       },
+                       {
+                           "championName":  "Thresh",
+                           "rawChampionName":  "game_character_displayname_Thresh",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Giant\u0027s Belt",
+                                             "itemID":  1011,
+                                             "price":  500,
+                                             "rawDescription":  "GeneratedTip_Item_1011_Description",
+                                             "rawDisplayName":  "Item_1011_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Tear of the Goddess",
+                                             "itemID":  3070,
+                                             "price":  400,
+                                             "rawDescription":  "GeneratedTip_Item_3070_Description",
+                                             "rawDisplayName":  "Item_3070_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  2,
+                                             "displayName":  "Health Potion",
+                                             "itemID":  2003,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_2003_Description",
+                                             "rawDisplayName":  "Item_2003_Name",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 6#TEST",
+                           "riotIdGameName":  "Player 6",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  1,
+                                          "creepScore":  0,
+                                          "deaths":  1,
+                                          "kills":  0,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "CHAOS"
+                       },
+                       {
+                           "championName":  "Jayce",
+                           "rawChampionName":  "game_character_displayname_Jayce",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Serrated Dirk",
+                                             "itemID":  3134,
+                                             "price":  300,
+                                             "rawDescription":  "GeneratedTip_Item_3134_Description",
+                                             "rawDisplayName":  "Item_3134_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Tear of the Goddess",
+                                             "itemID":  3070,
+                                             "price":  400,
+                                             "rawDescription":  "GeneratedTip_Item_3070_Description",
+                                             "rawDisplayName":  "Item_3070_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 7#TEST",
+                           "riotIdGameName":  "Player 7",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  1,
+                                          "creepScore":  0,
+                                          "deaths":  0,
+                                          "kills":  0,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "CHAOS"
+                       },
+                       {
+                           "championName":  "Lillia",
+                           "rawChampionName":  "game_character_displayname_Lillia",
+                           "isBot":  false,
+                           "isDead":  true,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Fated Ashes",
+                                             "itemID":  2508,
+                                             "price":  500,
+                                             "rawDescription":  "GeneratedTip_Item_2508_Description",
+                                             "rawDisplayName":  "Item_2508_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Tear of the Goddess",
+                                             "itemID":  3070,
+                                             "price":  400,
+                                             "rawDescription":  "GeneratedTip_Item_3070_Description",
+                                             "rawDisplayName":  "Item_3070_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  7.274612903594971,
+                           "riotId":  "Player 8#TEST",
+                           "riotIdGameName":  "Player 8",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  1,
+                                          "creepScore":  0,
+                                          "deaths":  1,
+                                          "kills":  0,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "CHAOS"
+                       },
+                       {
+                           "championName":  "Graves",
+                           "rawChampionName":  "game_character_displayname_Graves",
+                           "isBot":  false,
+                           "isDead":  true,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Serrated Dirk",
+                                             "itemID":  3134,
+                                             "price":  300,
+                                             "rawDescription":  "GeneratedTip_Item_3134_Description",
+                                             "rawDisplayName":  "Item_3134_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Boots",
+                                             "itemID":  1001,
+                                             "price":  300,
+                                             "rawDescription":  "GeneratedTip_Item_1001_Description",
+                                             "rawDisplayName":  "Item_1001_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  2,
+                                             "displayName":  "Health Potion",
+                                             "itemID":  2003,
+                                             "price":  50,
+                                             "rawDescription":  "GeneratedTip_Item_2003_Description",
+                                             "rawDisplayName":  "Item_2003_Name",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  4.8729095458984379,
+                           "riotId":  "Player 9#TEST",
+                           "riotIdGameName":  "Player 9",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  0,
+                                          "creepScore":  0,
+                                          "deaths":  1,
+                                          "kills":  1,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "CHAOS"
+                       },
+                       {
+                           "championName":  "Aurora",
+                           "rawChampionName":  "game_character_displayname_Aurora",
+                           "isBot":  false,
+                           "isDead":  false,
+                           "items":  [
+                                         {
+                                             "canUse":  false,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Lost Chapter",
+                                             "itemID":  3802,
+                                             "price":  250,
+                                             "rawDescription":  "GeneratedTip_Item_3802_Description",
+                                             "rawDisplayName":  "Item_3802_Name",
+                                             "slot":  0
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  false,
+                                             "count":  1,
+                                             "displayName":  "Refillable Potion",
+                                             "itemID":  2031,
+                                             "price":  150,
+                                             "rawDescription":  "GeneratedTip_Item_2031_Description",
+                                             "rawDisplayName":  "Item_2031_Name",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "canUse":  true,
+                                             "consumable":  true,
+                                             "count":  1,
+                                             "displayName":  "Poro-Snax",
+                                             "itemID":  2052,
+                                             "price":  0,
+                                             "rawDescription":  "GeneratedTip_Item_2052_Description",
+                                             "rawDisplayName":  "Item_2052_Name",
+                                             "slot":  6
+                                         }
+                                     ],
+                           "level":  3,
+                           "position":  "NONE",
+                           "respawnTimer":  0.0,
+                           "riotId":  "Player 10#TEST",
+                           "riotIdGameName":  "Player 10",
+                           "riotIdTagLine":  "TEST",
+                           "scores":  {
+                                          "assists":  1,
+                                          "creepScore":  0,
+                                          "deaths":  0,
+                                          "kills":  0,
+                                          "wardScore":  0.0
+                                      },
+                           "team":  "CHAOS"
+                       }
+                   ],
+    "gameData":  {
+                     "gameMode":  "ARAM",
+                     "gameTime":  56.59751510620117,
+                     "mapName":  "Map12",
+                     "mapNumber":  12,
+                     "mapTerrain":  "Default"
+                 }
+}

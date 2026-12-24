@@ -1,0 +1,10 @@
+class LolGetChampionAnalysis: data
+class Data: summary,strong_counters,weak_counters,core_items,boots,starter_items,fourth_items,fifth_items,sixth_items,summoner_spells,runes,skills,skill_masteries
+class Summary: average_stats
+class AverageStats: play,win_rate,pick_rate,ban_rate,tier
+class StrongCounter: champion_id,play,my_win_rate
+class CoreItems: ids,play,win,pick_rate
+class Runes: primary_page_id,primary_rune_ids,secondary_page_id,secondary_rune_ids,stat_mod_ids,play,win,pick_rate
+class Skills: order,play,win,pick_rate
+
+LolGetChampionAnalysis(Data(Summary(AverageStats(242659,0.51,0.11,0.04,1)),[StrongCounter(14,347,0.6),StrongCounter(92,359,0.58),StrongCounter(81,3004,0.56)],[StrongCounter(55,3269,0.48),StrongCounter(893,1873,0.48),StrongCounter(800,1723,0.48)],CoreItems([3118,4645,3157],7378,3851,0.12),CoreItems([3020],65114,33738,0.58),CoreItems([1056,2003,2003],2051,1012,0.98),[CoreItems([3089],18020,10428,0.32),CoreItems([3157],13618,8130,0.25),CoreItems([3041],4558,3668,0.08)],[CoreItems([3089],3095,1947,0.22),CoreItems([3135],2264,1266,0.16),CoreItems([3157],2179,1289,0.15)],[CoreItems([4629],45,25,0.16),CoreItems([3135],43,25,0.16),CoreItems([4646],31,20,0.11)],CoreItems([4,14],2038,1057,0.67),Runes(8100,[8112,8139,8140,8106],8200,[8210,8226],[5005,5008,5001],64371,32652,0.49),Skills(["W","Q","E","Q","Q","R","Q","W","Q","W","R","W","W","E","E"],1516,877,0.59),CoreItems(["Q","W","E"],2396,1408,0.93)))

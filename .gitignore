@@ -1,0 +1,16 @@
+# Rust build output
+/target
+
+# Editor / IDE
+.vscode/
+.idea/
+*.iml
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local scratch
+*.log
+*.png.tmp

@@ -1,0 +1,24 @@
+[package]
+name = "rsdeck"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+chrono = "0.4.46"
+dirs = "7.0.0"
+eframe = "0.38.1"
+egui_extras = { version = "0.38.1", features = ["image"] }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
+reqwest = { version = "0.13.5", features = ["blocking", "json"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+# Smaller, faster binary: strip symbols and optimize the whole program.
+[profile.release]
+strip = "symbols"
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+panic = "unwind"

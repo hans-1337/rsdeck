@@ -1,0 +1,10 @@
+class LolGetChampionAnalysis: data
+class Data: summary,core_items,boots,starter_items,fourth_items,summoner_spells,runes,skills,skill_masteries,counters_meta
+class Summary: average_stats
+class AverageStats: play,win_rate
+class CoreItems: ids,play,win,pick_rate
+class Runes: primary_page_id,primary_rune_ids,secondary_page_id,secondary_rune_ids,stat_mod_ids,play,win,pick_rate
+class Skills: order,play,win,pick_rate
+class CountersMeta: message
+
+LolGetChampionAnalysis(Data(Summary(AverageStats(78258,0.51)),CoreItems([6655,4646,4645],47,21,0.19),CoreItems([3020],29319,15016,0.88),CoreItems([2031,3802],217,104,0.64),[CoreItems([3089],8175,4152,0.25),CoreItems([3135],6240,2973,0.19),CoreItems([3157],4861,2362,0.15)],CoreItems([4,32],336,171,0.65),Runes(8100,[8128,8126,8140,8106],8000,[8009,8014],[5008,5008,5001],13045,6558,0.31),Skills(["Q","W","E","Q","Q","R","Q","W","Q","W","R","W","W","E","E"],255,137,0.5),CoreItems(["Q","W","E"],375,202,0.74),CountersMeta("Insufficient matchup sample. See data.summary.positions[].counters[] for raw matchup data (smaller sample).")))
