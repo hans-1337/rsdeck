@@ -80,6 +80,12 @@ Start League as usual; RSDeck picks up the client and the live game on its own.
 
 ---
 
+## License
+
+Released under the [MIT License](LICENSE).
+
+---
+
 ## Disclaimer
 
 RSDeck is an independent, unofficial project. It isn't endorsed by, affiliated
